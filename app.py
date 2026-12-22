@@ -95,7 +95,7 @@ class ProbabilisticRiskAssessment:
 class ProbabilisticMathEngine:
     def __init__(self):
         self.scaler = StandardScaler()
-        self.classifier = LogisticRegression(penalty='l2', C=1.0, random_state=42)
+        self.classifier = LogisticRegression(C=1.0, random_state=42)
         self.mle_shape = None
         self.mle_loc = None
         self.mle_scale = None
